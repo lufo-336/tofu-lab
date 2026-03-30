@@ -31,8 +31,8 @@ resource "docker_container" "api" {
     internal = 8000
     external = 8000
   }
- # volumes {
-  #  volume_name    = docker_volume.data.name
-   #container_path = "/data/repository"
-  #}
+volumes {
+    volume_name    = docker_volume.data.name
+    container_path = "/data/repository"
+  }
 }
